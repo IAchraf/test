@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salma Idrissi — Élève ingénieure en IA et santé numérique</title>
+  <meta name="description" content="Portfolio de Salma Idrissi, élève ingénieure GDIAS : projets web, données de santé et intelligence artificielle.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="#accueil">SI<span>.</span></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menu" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <img class="avatar" src="images/avatar.svg" alt="Portrait illustré de Salma Idrissi" width="160" height="160">
+      <div>
+        <p class="sur-titre">Bonjour, je suis</p>
+        <h1>Salma Idrissi</h1>
+        <p class="role">Élève ingénieure en génie digital et IA en santé</p>
+        <div class="actions">
+          <a class="btn" href="docs/cv-salma-idrissi.pdf" download>Télécharger mon CV</a>
+          <a class="btn btn-ligne" href="#projets">Voir mes projets</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Étudiante en deuxième année du cycle ingénieur, je conçois des applications web
+        utiles aux soignants : prise de rendez-vous, suivi de patients, tableaux de bord.
+        J'aime les interfaces simples et les données bien rangées.</p>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <ul class="competences">
+        <li><strong>HTML</strong><span class="jauge"><span style="width:90%"></span></span></li>
+        <li><strong>CSS</strong><span class="jauge"><span style="width:80%"></span></span></li>
+        <li><strong>JavaScript</strong><span class="jauge"><span style="width:70%"></span></span></li>
+        <li><strong>PHP</strong><span class="jauge"><span style="width:55%"></span></span></li>
+        <li><strong>SQL</strong><span class="jauge"><span style="width:75%"></span></span></li>
+        <li><strong>Python</strong><span class="jauge"><span style="width:65%"></span></span></li>
+      </ul>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="filtres" role="group" aria-label="Filtrer les projets">
+        <button class="filtre actif" data-filtre="tous">Tous</button>
+        <button class="filtre" data-filtre="web">Web</button>
+        <button class="filtre" data-filtre="donnees">Données</button>
+        <button class="filtre" data-filtre="ia">IA</button>
+      </div>
+      <div class="grille">
+        <article class="carte" data-cat="web">
+          <img src="images/projet-rdv.svg" alt="Aperçu de l'application de rendez-vous" width="400" height="220">
+          <h3>Clinique Al Amal — rendez-vous</h3>
+          <p>Formulaire de prise de rendez-vous validé en JavaScript.</p>
+          <a href="https://github.com/salma-idrissi/rdv-al-amal">Code source</a>
+        </article>
+        <article class="carte" data-cat="donnees">
+          <img src="images/projet-tableau.svg" alt="Aperçu du tableau de bord des consultations" width="400" height="220">
+          <h3>Tableau de bord des consultations</h3>
+          <p>Statistiques mensuelles d'un service fictif, base MySQL.</p>
+          <a href="https://github.com/salma-idrissi/tableau-consultations">Code source</a>
+        </article>
+        <article class="carte" data-cat="ia">
+          <img src="images/projet-ia.svg" alt="Aperçu du modèle de prédiction" width="400" height="220">
+          <h3>Prédire l'affluence aux urgences</h3>
+          <p>Modèle de régression entraîné sur des données synthétiques.</p>
+          <a href="https://github.com/salma-idrissi/affluence-urgences">Code source</a>
+        </article>
+        <article class="carte" data-cat="web">
+          <img src="images/projet-module.svg" alt="Aperçu du projet du module Développement Web" width="400" height="220">
+          <h3>Projet du module Développement Web</h3>
+          <p>Application PHP organisée en MVC.</p>
+          <a href="https://github.com/salma-idrissi/projet-dw">Code source</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="formulaire" novalidate>
+        <label for="nom">Nom</label>
+        <input id="nom" name="nom" type="text" autocomplete="name">
+        <p class="erreur" id="err-nom"></p>
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email">
+        <p class="erreur" id="err-email"></p>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <p class="erreur" id="err-message"></p>
+        <button class="btn" type="submit">Envoyer</button>
+        <p class="succes" id="succes" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <a href="https://github.com/salma-idrissi">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/salma-idrissi-exemple">LinkedIn</a>
+    </p>
+    <p>© <span id="annee">2026</span> Salma Idrissi — portfolio fictif réalisé pour le module Développement Web.</p>
+  </footer>
+</body>
+</html>
